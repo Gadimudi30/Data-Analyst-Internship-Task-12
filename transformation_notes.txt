@@ -1,0 +1,67 @@
+Task 12 – Power BI Data Transformation using Power Query
+
+Dataset:
+Sample Superstore Dataset (CSV)
+
+Objective:
+Clean and transform raw data using Power Query before building dashboard visuals.
+
+
+Steps Performed:
+
+1. Imported Data
+- Opened Power BI Desktop
+- Used Get Data → Text/CSV
+- Loaded dataset into Power Query Editor
+
+2. Removed Unnecessary Columns
+- Removed Row ID
+- Removed Postal Code
+- Removed Country
+Reason: These columns were not useful for analysis
+
+3. Renamed Columns
+- Order Date
+- Ship Date
+- Product Name
+- Sub-Category
+Reason: Better readability and clean naming
+
+4. Changed Data Types
+- Dates → Date format
+- Sales, Profit, Discount → Decimal number
+- Quantity → Whole number
+- Category/Region/Segment → Text
+Reason: Correct datatypes improve calculations and performance
+
+5. Handled Missing Values
+- Checked for null or blank values
+- Replaced numeric blanks with 0 or removed rows where necessary
+Reason: Prevents errors during analysis
+
+6. Created New Columns
+- Profit Status (Profit/Loss using conditional column)
+- Sales Range (Low/Medium/High categories)
+- Shipping Days (ShipDate – OrderDate)
+Reason: Helps in better business insights and segmentation
+
+7. Applied Changes
+- Clicked Close & Apply to load cleaned data into Power BI
+
+8. Built Visualizations
+- Sales by Category (Bar chart)
+- Profit by Region (Column chart)
+- Sales vs Profit (Scatter plot)
+- KPI cards for Total Sales and Total Profit
+
+
+Outcome:
+The raw dataset was successfully cleaned, transformed, and prepared for analysis.
+Created an interactive dashboard to understand sales and profit performance across regions and categories.
+
+Tools Used:
+Power BI Desktop
+Power Query Editor
+
+Result:
+Data is ready for reporting and business insights.
